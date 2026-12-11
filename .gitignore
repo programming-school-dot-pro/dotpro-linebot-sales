@@ -1,0 +1,14 @@
+# Claude Code と Codex の指示と設定（配布するZIPから置く。GitHubには上げない）
+AGENTS.md
+.claude/
+.codex/
+
+# 手元のPythonの仮想環境と、Pythonが自動で作るファイル
+.venv/
+__pycache__/
+
+# Codexのスキルの置き場所（20章で使う。GitHubには上げない）
+.agents/
+
+# macOSのFinderが自動で作るファイル
+.DS_Store
